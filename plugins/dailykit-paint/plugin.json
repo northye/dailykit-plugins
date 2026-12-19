@@ -1,0 +1,10 @@
+{
+  "id": "dailykit-paint",
+  "name": "图片编辑器",
+  "version": "1.0.0",
+  "description": "画笔、橡皮、方框、圆圈、箭头、直线、抠图去背景、贴图合成，导出透明 PNG，自动保存。",
+  "author": "skure (初版来源) · northye 整理为插件",
+  "icon": "🖼",
+  "ui": "ui.html",
+  "nav": true
+}

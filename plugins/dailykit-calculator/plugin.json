@@ -1,0 +1,10 @@
+{
+  "id": "dailykit-calculator",
+  "name": "计算器与函数图像",
+  "version": "1.0.0",
+  "description": "真分数排版、三角函数、导数、解方程、联立方程、不等式；多函数曲线同图画图并导出 PNG。",
+  "author": "skure (初版来源) · northye 整理为插件",
+  "icon": "🧮",
+  "ui": "ui.html",
+  "nav": true
+}

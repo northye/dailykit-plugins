@@ -1,0 +1,10 @@
+{
+  "id": "dailykit-notes",
+  "name": "便签",
+  "version": "1.0.0",
+  "description": "富文本便签：加粗斜体下划线、颜色字号、插图、画笔圈画、导出 PNG、多张便签和分组。",
+  "author": "skure (初版来源) · northye 整理为插件",
+  "icon": "📝",
+  "ui": "ui.html",
+  "nav": true
+}

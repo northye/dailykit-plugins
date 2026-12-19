@@ -1,0 +1,10 @@
+{
+  "id": "dailykit-lucky",
+  "name": "随机抽奖",
+  "version": "1.0.0",
+  "description": "转盘 / 直接生成两种模式，支持「选项|权重」加权抽奖，结果留在本机。",
+  "author": "skure (初版来源) · northye 整理为插件",
+  "icon": "🎲",
+  "ui": "ui.html",
+  "nav": true
+}

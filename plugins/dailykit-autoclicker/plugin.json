@@ -1,0 +1,10 @@
+{
+  "id": "dailykit-autoclicker",
+  "name": "鼠标连点器",
+  "version": "1.0.0",
+  "description": "在光标位置按自定义间隔/按键/次数连点，支持全局停止热键（F6–F12，默认 F8）。",
+  "author": "skure (初版来源) · northye 整理为插件",
+  "icon": "🖱",
+  "ui": "ui.html",
+  "nav": true
+}

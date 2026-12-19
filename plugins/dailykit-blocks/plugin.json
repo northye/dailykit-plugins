@@ -1,0 +1,10 @@
+{
+  "id": "dailykit-blocks",
+  "name": "积木编程",
+  "version": "1.0.0",
+  "description": "拖积木拼流程（判断/循环/变量/函数/数学/文本/电脑/应用），在本地沙箱运行，支持事件触发和积木插件。",
+  "author": "skure (初版来源) · northye 整理为插件",
+  "icon": "🧩",
+  "ui": "ui.html",
+  "nav": true
+}

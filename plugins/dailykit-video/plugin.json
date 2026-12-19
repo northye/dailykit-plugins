@@ -1,0 +1,10 @@
+{
+  "id": "dailykit-video",
+  "name": "视频工坊",
+  "version": "1.0.0",
+  "description": "整体音量、剪成两段、插入视频、导出当前帧；时间轴可拼视频、加字幕、配乐、导出成片（需主程序 ffmpeg）。",
+  "author": "skure (初版来源) · northye 整理为插件",
+  "icon": "🎬",
+  "ui": "ui.html",
+  "nav": true
+}

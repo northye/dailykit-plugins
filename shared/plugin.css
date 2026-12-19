@@ -1,0 +1,16 @@
+/* 插件页基础样式：在 DailyKit 的样式表之后加载，重置 iframe 内的滚动和内边距。 */
+html { background: var(--bg, #070910); }
+html, body { height: auto !important; min-height: 100%; overflow: auto !important; }
+body {
+  margin: 0;
+  padding: 18px 22px 44px;
+  background: transparent !important;
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 0.875rem;
+}
+#view { display: block; padding: 0; min-height: 40vh; }
+.toasts { z-index: 300; }
+#modalRoot { position: relative; z-index: 200; }
+/* 嵌在 DailyKit 的插件 iframe 里时透明，让主界面的背景透出来 */
+html.dk-embedded, html.dk-embedded body { background: transparent !important; }

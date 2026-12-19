@@ -1,0 +1,10 @@
+{
+  "id": "dailykit-launch-chain",
+  "name": "启动链",
+  "version": "1.0.0",
+  "description": "按顺序启动程序 / 打开文件夹 / 网址 / 命令，每步可设等待秒数；支持从开始菜单添加。",
+  "author": "skure (初版来源) · northye 整理为插件",
+  "icon": "🚀",
+  "ui": "ui.html",
+  "nav": true
+}

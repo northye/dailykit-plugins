@@ -1,0 +1,10 @@
+{
+  "id": "dailykit-shortcuts",
+  "name": "快捷键表",
+  "version": "1.0.0",
+  "description": "查看 DailyKit 的快捷键清单，支持按 ? 快速打开。",
+  "author": "skure (初版来源) · northye 整理为插件",
+  "icon": "⌨",
+  "ui": "ui.html",
+  "nav": true
+}

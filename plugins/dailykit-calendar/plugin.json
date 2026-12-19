@@ -1,0 +1,10 @@
+{
+  "id": "dailykit-calendar",
+  "name": "农历日历",
+  "version": "1.0.0",
+  "description": "农历阳历双历、节气与节日、日记计划、每日心情、每年固定日期（阳历/农历）。",
+  "author": "skure (初版来源) · northye 整理为插件",
+  "icon": "📅",
+  "ui": "ui.html",
+  "nav": true
+}

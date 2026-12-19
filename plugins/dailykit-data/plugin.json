@@ -1,0 +1,10 @@
+{
+  "id": "dailykit-data",
+  "name": "分级表与统计图",
+  "version": "1.0.0",
+  "description": "分级表（待分类暂存区、拖拽归类、横版图片导出）+ 柱状/折线/组合/饼/雷达统计图。",
+  "author": "skure (初版来源) · northye 整理为插件",
+  "icon": "📊",
+  "ui": "ui.html",
+  "nav": true
+}

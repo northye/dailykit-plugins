@@ -1,0 +1,10 @@
+{
+  "id": "dailykit-flow",
+  "name": "流程规则引擎",
+  "version": "1.0.0",
+  "description": "节点式规则引擎：输入 → 判断 / 映射表 / 计算 / 随机 → 输出；支持拖拽连线、撤销重做、保存工程。",
+  "author": "skure (初版来源) · northye 整理为插件",
+  "icon": "🧩",
+  "ui": "ui.html",
+  "nav": true
+}
